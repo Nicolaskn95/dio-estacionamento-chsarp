@@ -1,0 +1,14 @@
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/bin/Debug/net8.0/Estacionamento
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/bin/Debug/net8.0/Estacionamento.deps.json
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/bin/Debug/net8.0/Estacionamento.runtimeconfig.json
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/bin/Debug/net8.0/Estacionamento.dll
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/bin/Debug/net8.0/Estacionamento.pdb
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.GeneratedMSBuildEditorConfig.editorconfig
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.AssemblyInfoInputs.cache
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.AssemblyInfo.cs
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.csproj.CoreCompileInputs.cache
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.dll
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/refint/Estacionamento.dll
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.pdb
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/Estacionamento.genruntimeconfig.cache
+/home/developer/estudos/dio/dotnet8-trilha-net-fundamentos-desafio/Estacionamento/obj/Debug/net8.0/ref/Estacionamento.dll
